@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NaiHouse Finder",
+  "description": "A premium AI-powered house hunting assistant for Nairobi, offering neighborhood insights, price trends, and personalized recommendations using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
